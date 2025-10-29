@@ -1,0 +1,26 @@
+# ---------------- PyTorch 2.0.0 + CUDA 11.8 ----------------
+torch==2.0.0+cu118
+torchvision==0.15.1+cu118
+torchaudio==2.0.1+cu118
+-f https://download.pytorch.org/whl/torch_stable.html
+
+# ---------------- YOLOv8 ----------------
+ultralytics>=8.0.0
+
+# ---------------- Xử lý dữ liệu ----------------
+numpy == 1.24.4
+pandas>=1.4
+scikit-learn>=1.1
+opencv-python>=4.5
+Pillow>=9.0
+pyyaml>=6.0
+requests>=2.27
+tqdm>=4.64
+
+# ---------------- Visualization ----------------
+matplotlib>=3.5
+seaborn>=0.11
+
+# ---------------- Jupyter (tuỳ chọn) ----------------
+jupyterlab>=3.4
+

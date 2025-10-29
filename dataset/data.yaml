@@ -1,0 +1,12 @@
+path: D:\Project\trash_car\dataset
+train: D:\Project\trash_car\dataset\images\train
+val: D:\Project\trash_car\dataset\images\val
+nc: 1
+names: ['trash']
+
+roboflow:
+  workspace: trashcarobjectdetection
+  project: trashcar-objectdetection
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/trashcarobjectdetection/trashcar-objectdetection/dataset/5
